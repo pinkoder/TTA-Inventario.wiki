@@ -1,0 +1,1 @@
+Idea de ventana modal: se pondrá un nuevo botón llamado "enviar" abajo de cada label, ese botón tendrá la función de enviar en una ventana flotante los productos seleccionados y que se puedan restar de la base de datos a modo de venta  
